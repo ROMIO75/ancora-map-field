@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/logo.png" alt="Ancora Map Field logo" width="140" />
+  <img src="assets/banner.jpg" alt="Ancora Map Field banner" width="100%" />
 </p>
 
 <h1 align="center">Ancora Map Field</h1>
