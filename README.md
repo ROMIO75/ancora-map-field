@@ -40,6 +40,10 @@ Get **Ancora Map Field** for free on the Microsoft Store:
 - No tracking — your map files and location stay **100% on your device** and are never uploaded to external servers.
 
 ### <img src="assets/pro-logo.png" alt="Ancora Map Pro logo" width="28" align="absmiddle" /> Coming Soon: Ancora Map Pro
+<p align="center">
+  <img src="assets/field-vs-pro.jpg" alt="Ancora Map Field vs Ancora Map Pro" width="85%" />
+</p>
+
 Need to **draw, edit, and color-code** your own custom territory polygons?
 **Ancora Map Pro** is currently in development as the companion editor for Ancora Map Field.
 Have a feature request for Pro? **[Open an Issue →](https://github.com/ROMIO75/ancora-map-field/issues/new/choose)**
