@@ -1,6 +1,12 @@
-# Ancora Map Field
+<p align="center">
+  <img src="assets/logo.png" alt="Ancora Map Field logo" width="140" />
+</p>
 
-**A lightweight, privacy-first Windows app for viewing and navigating KML & GeoJSON territory maps.**
+<h1 align="center">Ancora Map Field</h1>
+
+<p align="center">
+  <strong>A lightweight, privacy-first Windows app for viewing and navigating KML &amp; GeoJSON territory maps.</strong>
+</p>
 
 [![Microsoft Store](https://img.shields.io/badge/Download-Microsoft%20Store-0078D4?logo=microsoft&logoColor=white)](https://apps.microsoft.com/detail/9p6dm2vgkcdf)
 [![Platform](https://img.shields.io/badge/Platform-Windows-0078D6?logo=windows&logoColor=white)](https://apps.microsoft.com/detail/9p6dm2vgkcdf)
@@ -33,7 +39,7 @@ Get **Ancora Map Field** for free on the Microsoft Store:
 - No user accounts required
 - No tracking — your map files and location stay **100% on your device** and are never uploaded to external servers.
 
-### Coming Soon: Ancora Map Pro
+### <img src="assets/pro-logo.png" alt="Ancora Map Pro logo" width="28" align="absmiddle" /> Coming Soon: Ancora Map Pro
 Need to **draw, edit, and color-code** your own custom territory polygons?
 **Ancora Map Pro** is currently in development as the companion editor for Ancora Map Field.
 Have a feature request for Pro? **[Open an Issue →](https://github.com/ROMIO75/ancora-map-field/issues/new/choose)**
