@@ -2,19 +2,25 @@
   <img src="assets/banner.jpg" alt="Ancora Map Field banner" width="100%" />
 </p>
 
-<h1 align="center">Ancora Map Field</h1>
+<h1 align="center">
+  <img src="assets/logo.png" alt="Ancora Map Field logo" width="38" align="absmiddle" />&nbsp;Ancora Map Field
+</h1>
 
 <p align="center">
   <strong>A lightweight, privacy-first Windows app for viewing and navigating KML &amp; GeoJSON territory maps.</strong>
 </p>
 
-[![Microsoft Store](https://img.shields.io/badge/Download-Microsoft%20Store-0078D4?logo=microsoft&logoColor=white)](https://apps.microsoft.com/detail/9p6dm2vgkcdf)
-[![Platform](https://img.shields.io/badge/Platform-Windows-0078D6?logo=windows&logoColor=white)](https://apps.microsoft.com/detail/9p6dm2vgkcdf)
-[![Price](https://img.shields.io/badge/Price-Free-2EA44F)](https://apps.microsoft.com/detail/9p6dm2vgkcdf)
-[![Languages](https://img.shields.io/badge/Languages-15-blueviolet)](https://apps.microsoft.com/detail/9p6dm2vgkcdf)
-[![Privacy](https://img.shields.io/badge/Privacy-Local--First-informational)](#privacy-first)
+<p align="center">
+  <a href="https://apps.microsoft.com/detail/9p6dm2vgkcdf"><img src="https://img.shields.io/badge/Download-Microsoft%20Store-0078D4?logo=microsoft&logoColor=white" alt="Microsoft Store" /></a>
+  <a href="https://apps.microsoft.com/detail/9p6dm2vgkcdf"><img src="https://img.shields.io/badge/Platform-Windows-0078D6?logo=windows&logoColor=white" alt="Platform Windows" /></a>
+  <a href="https://apps.microsoft.com/detail/9p6dm2vgkcdf"><img src="https://img.shields.io/badge/Price-Free-2EA44F" alt="Price Free" /></a>
+  <a href="https://apps.microsoft.com/detail/9p6dm2vgkcdf"><img src="https://img.shields.io/badge/Languages-15-blueviolet" alt="15 Languages" /></a>
+  <a href="PRIVACY.md"><img src="https://img.shields.io/badge/Privacy-Local--First-informational" alt="Privacy Local-First" /></a>
+</p>
 
-> **Language:** [English](#english) · [Deutsch](#deutsch) · [Русский](#русский)
+<p align="center">
+  <strong>Language:</strong> <a href="#english">English</a> · <a href="#deutsch">Deutsch</a> · <a href="#русский">Русский</a>
+</p>
 
 ---
 
@@ -38,6 +44,7 @@ Get **Ancora Map Field** for free on the Microsoft Store:
 - No subscriptions
 - No user accounts required
 - No tracking — your map files and location stay **100% on your device** and are never uploaded to external servers.
+- Read the full **[Privacy Policy (PRIVACY.md)](PRIVACY.md)**.
 
 ### <img src="assets/pro-logo.png" alt="Ancora Map Pro logo" width="28" align="absmiddle" /> Coming Soon: Ancora Map Pro
 <p align="center">
@@ -74,10 +81,15 @@ Hol dir **Ancora Map Field** kostenlos im Microsoft Store:
 ### Datenschutz
 - Keine Werbung, keine Abos, kein Benutzerkonto nötig.
 - Kein Tracking — deine Kartendateien und dein Standort bleiben **lokal auf deinem Gerät**.
+- Vollständige **[Datenschutzerklärung (PRIVACY.md)](PRIVACY.md#deutsch)**.
 
-### Demnächst: Ancora Map Pro
+### <img src="assets/pro-logo.png" alt="Ancora Map Pro logo" width="28" align="absmiddle" /> Demnächst: Ancora Map Pro
 Du möchtest eigene Gebiete **zeichnen, bearbeiten und farblich markieren**?
 **Ancora Map Pro** ist in Entwicklung. Ideen und Wünsche gerne über **[Issues](https://github.com/ROMIO75/ancora-map-field/issues/new/choose)** teilen!
+
+### Feedback & Support
+- Fehler gefunden? **[Bug melden](https://github.com/ROMIO75/ancora-map-field/issues/new?template=bug_report.md)**
+- Idee oder neue Sprache vorschlagen? **[Feature vorschlagen](https://github.com/ROMIO75/ancora-map-field/issues/new?template=feature_request.md)**
 
 ---
 
@@ -99,7 +111,12 @@ Du möchtest eigene Gebiete **zeichnen, bearbeiten und farblich markieren**?
 ### Приватность
 - Без рекламы, без подписок и без аккаунтов.
 - Без отслеживания — файлы карт и геопозиция остаются **только на твоём устройстве**.
+- Подробнее: **[Политика конфиденциальности (PRIVACY.md)](PRIVACY.md#русский)**.
 
-### Скоро: Ancora Map Pro
+### <img src="assets/pro-logo.png" alt="Ancora Map Pro logo" width="28" align="absmiddle" /> Скоро: Ancora Map Pro
 Нужно **рисовать, редактировать и раскрашивать** свои полигоны территорий?
 **Ancora Map Pro** готовится к выходу. Если есть идеи или пожелания — пиши в **[Issues](https://github.com/ROMIO75/ancora-map-field/issues/new/choose)**!
+
+### Обратная связь и поддержка
+- Нашёл ошибку? **[Сообщить о баге](https://github.com/ROMIO75/ancora-map-field/issues/new?template=bug_report.md)**
+- Нужна новая функция или язык? **[Предложить идею](https://github.com/ROMIO75/ancora-map-field/issues/new?template=feature_request.md)**
