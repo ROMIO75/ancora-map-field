@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="assets/banner.jpg" alt="Ancora Map Field banner" width="100%" />
+  <img src="assets/banner.jpg" alt="Sibkai Map Field banner" width="100%" />
 </p>
 
 <h1 align="center">
-  <img src="assets/logo.png" alt="Ancora Map Field logo" width="38" align="absmiddle" />&nbsp;Ancora Map Field
+  <img src="assets/logo.png" alt="Sibkai Map Field logo" width="38" align="absmiddle" />&nbsp;Sibkai Map Field
 </h1>
 
 <p align="center">
@@ -27,7 +27,7 @@
 ## English
 
 ### Download
-Get **Ancora Map Field** for free on the Microsoft Store:
+Get **Sibkai Map Field** for free on the Microsoft Store:
 **[apps.microsoft.com/detail/9p6dm2vgkcdf](https://apps.microsoft.com/detail/9p6dm2vgkcdf)**
 
 ### Key Features
@@ -46,18 +46,18 @@ Get **Ancora Map Field** for free on the Microsoft Store:
 - No tracking — your map files and location stay **100% on your device** and are never uploaded to external servers.
 - Read the full **[Privacy Policy (PRIVACY.md)](PRIVACY.md)**.
 
-### <img src="assets/pro-logo.png" alt="Ancora Map Pro logo" width="28" align="absmiddle" /> Coming Soon: Ancora Map Pro
+### <img src="assets/pro-logo.png" alt="Sibkai Map Pro logo" width="28" align="absmiddle" /> Coming Soon: Sibkai Map Pro
 <p align="center">
-  <img src="assets/field-vs-pro.jpg" alt="Ancora Map Field vs Ancora Map Pro" width="85%" />
+  <img src="assets/field-vs-pro.jpg" alt="Sibkai Map Field vs Sibkai Map Pro" width="85%" />
 </p>
 
 Need to **draw, edit, and color-code** your own custom territory polygons?
-**Ancora Map Pro** is currently in development as the companion editor for Ancora Map Field.
-Have a feature request for Pro? **[Open an Issue →](https://github.com/ROMIO75/ancora-map-field/issues/new/choose)**
+**Sibkai Map Pro** is currently in development as the companion editor for Sibkai Map Field.
+Have a feature request for Pro? **[Open an Issue →](https://github.com/ROMIO75/sibkai-map-field/issues/new/choose)**
 
 ### Feedback & Support
-- Found a bug? **[Report a bug](https://github.com/ROMIO75/ancora-map-field/issues/new?template=bug_report.md)**
-- Want a new feature or language? **[Request a feature](https://github.com/ROMIO75/ancora-map-field/issues/new?template=feature_request.md)**
+- Found a bug? **[Report a bug](https://github.com/ROMIO75/sibkai-map-field/issues/new?template=bug_report.md)**
+- Want a new feature or language? **[Request a feature](https://github.com/ROMIO75/sibkai-map-field/issues/new?template=feature_request.md)**
 
 > *Note: This repository is the official public hub for documentation, feedback, and feature requests. The application source code is not published here.*
 
@@ -66,7 +66,7 @@ Have a feature request for Pro? **[Open an Issue →](https://github.com/ROMIO75
 ## Deutsch
 
 ### Download
-Hol dir **Ancora Map Field** kostenlos im Microsoft Store:
+Hol dir **Sibkai Map Field** kostenlos im Microsoft Store:
 **[apps.microsoft.com/detail/9p6dm2vgkcdf](https://apps.microsoft.com/detail/9p6dm2vgkcdf)**
 
 ### Hauptfunktionen
@@ -83,20 +83,20 @@ Hol dir **Ancora Map Field** kostenlos im Microsoft Store:
 - Kein Tracking — deine Kartendateien und dein Standort bleiben **lokal auf deinem Gerät**.
 - Vollständige **[Datenschutzerklärung (PRIVACY.md)](PRIVACY.md#deutsch)**.
 
-### <img src="assets/pro-logo.png" alt="Ancora Map Pro logo" width="28" align="absmiddle" /> Demnächst: Ancora Map Pro
+### <img src="assets/pro-logo.png" alt="Sibkai Map Pro logo" width="28" align="absmiddle" /> Demnächst: Sibkai Map Pro
 Du möchtest eigene Gebiete **zeichnen, bearbeiten und farblich markieren**?
-**Ancora Map Pro** ist in Entwicklung. Ideen und Wünsche gerne über **[Issues](https://github.com/ROMIO75/ancora-map-field/issues/new/choose)** teilen!
+**Sibkai Map Pro** ist in Entwicklung. Ideen und Wünsche gerne über **[Issues](https://github.com/ROMIO75/sibkai-map-field/issues/new/choose)** teilen!
 
 ### Feedback & Support
-- Fehler gefunden? **[Bug melden](https://github.com/ROMIO75/ancora-map-field/issues/new?template=bug_report.md)**
-- Idee oder neue Sprache vorschlagen? **[Feature vorschlagen](https://github.com/ROMIO75/ancora-map-field/issues/new?template=feature_request.md)**
+- Fehler gefunden? **[Bug melden](https://github.com/ROMIO75/sibkai-map-field/issues/new?template=bug_report.md)**
+- Idee oder neue Sprache vorschlagen? **[Feature vorschlagen](https://github.com/ROMIO75/sibkai-map-field/issues/new?template=feature_request.md)**
 
 ---
 
 ## Русский
 
 ### Скачать
-Установи **Ancora Map Field** бесплатно из Microsoft Store:
+Установи **Sibkai Map Field** бесплатно из Microsoft Store:
 **[apps.microsoft.com/detail/9p6dm2vgkcdf](https://apps.microsoft.com/detail/9p6dm2vgkcdf)**
 
 ### Возможности
@@ -113,10 +113,10 @@ Du möchtest eigene Gebiete **zeichnen, bearbeiten und farblich markieren**?
 - Без отслеживания — файлы карт и геопозиция остаются **только на твоём устройстве**.
 - Подробнее: **[Политика конфиденциальности (PRIVACY.md)](PRIVACY.md#русский)**.
 
-### <img src="assets/pro-logo.png" alt="Ancora Map Pro logo" width="28" align="absmiddle" /> Скоро: Ancora Map Pro
+### <img src="assets/pro-logo.png" alt="Sibkai Map Pro logo" width="28" align="absmiddle" /> Скоро: Sibkai Map Pro
 Нужно **рисовать, редактировать и раскрашивать** свои полигоны территорий?
-**Ancora Map Pro** готовится к выходу. Если есть идеи или пожелания — пиши в **[Issues](https://github.com/ROMIO75/ancora-map-field/issues/new/choose)**!
+**Sibkai Map Pro** готовится к выходу. Если есть идеи или пожелания — пиши в **[Issues](https://github.com/ROMIO75/sibkai-map-field/issues/new/choose)**!
 
 ### Обратная связь и поддержка
-- Нашёл ошибку? **[Сообщить о баге](https://github.com/ROMIO75/ancora-map-field/issues/new?template=bug_report.md)**
-- Нужна новая функция или язык? **[Предложить идею](https://github.com/ROMIO75/ancora-map-field/issues/new?template=feature_request.md)**
+- Нашёл ошибку? **[Сообщить о баге](https://github.com/ROMIO75/sibkai-map-field/issues/new?template=bug_report.md)**
+- Нужна новая функция или язык? **[Предложить идею](https://github.com/ROMIO75/sibkai-map-field/issues/new?template=feature_request.md)**

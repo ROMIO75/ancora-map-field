@@ -1,6 +1,6 @@
 ---
 name: Bug Report
-about: Report a problem or unexpected behavior in Ancora Map Field
+about: Report a problem or unexpected behavior in Sibkai Map Field
 title: "[Bug]: "
 labels: bug
 ---
