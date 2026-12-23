@@ -7,7 +7,7 @@ labels: enhancement
 
 **Which app is this for?**
 - [ ] Sibkai Map Field (Free)
-- [ ] Sibkai Map Pro (Upcoming)
+- [ ] Sibkai Map Pro
 
 **Describe the feature you'd like**
 What would make the app more useful for you?

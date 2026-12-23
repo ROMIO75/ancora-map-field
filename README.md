@@ -46,14 +46,13 @@ Get **Sibkai Map Field** for free on the Microsoft Store:
 - No tracking — your map files and location stay **100% on your device** and are never uploaded to external servers.
 - Read the full **[Privacy Policy (PRIVACY.md)](PRIVACY.md)**.
 
-### <img src="assets/pro-logo.png" alt="Sibkai Map Pro logo" width="28" align="absmiddle" /> Coming Soon: Sibkai Map Pro
+### <img src="assets/pro-logo.png" alt="Sibkai Map Pro logo" width="28" align="absmiddle" /> Companion Editor: Sibkai Map Pro
 <p align="center">
   <img src="assets/field-vs-pro.jpg" alt="Sibkai Map Field vs Sibkai Map Pro" width="85%" />
 </p>
 
-Need to **draw, edit, and color-code** your own custom territory polygons?
-**Sibkai Map Pro** is currently in development as the companion editor for Sibkai Map Field.
-Have a feature request for Pro? **[Open an Issue →](https://github.com/ROMIO75/sibkai-map-field/issues/new/choose)**
+Need to **draw, edit, color-code, and export** your own custom territory polygons?
+Check out **[Sibkai Map Pro](https://github.com/ROMIO75/sibkai-map-pro)** — the companion territory editor on the **[Microsoft Store](https://apps.microsoft.com/detail/9PN9N1W3TN63)**!
 
 ### Feedback & Support
 - Found a bug? **[Report a bug](https://github.com/ROMIO75/sibkai-map-field/issues/new?template=bug_report.md)**
@@ -83,9 +82,9 @@ Hol dir **Sibkai Map Field** kostenlos im Microsoft Store:
 - Kein Tracking — deine Kartendateien und dein Standort bleiben **lokal auf deinem Gerät**.
 - Vollständige **[Datenschutzerklärung (PRIVACY.md)](PRIVACY.md#deutsch)**.
 
-### <img src="assets/pro-logo.png" alt="Sibkai Map Pro logo" width="28" align="absmiddle" /> Demnächst: Sibkai Map Pro
-Du möchtest eigene Gebiete **zeichnen, bearbeiten und farblich markieren**?
-**Sibkai Map Pro** ist in Entwicklung. Ideen und Wünsche gerne über **[Issues](https://github.com/ROMIO75/sibkai-map-field/issues/new/choose)** teilen!
+### <img src="assets/pro-logo.png" alt="Sibkai Map Pro logo" width="28" align="absmiddle" /> Begleit-Editor: Sibkai Map Pro
+Du möchtest eigene Gebiete **zeichnen, bearbeiten, farblich markieren und exportieren**?
+Sieh dir **[Sibkai Map Pro](https://github.com/ROMIO75/sibkai-map-pro)** an — im **[Microsoft Store](https://apps.microsoft.com/detail/9PN9N1W3TN63)**!
 
 ### Feedback & Support
 - Fehler gefunden? **[Bug melden](https://github.com/ROMIO75/sibkai-map-field/issues/new?template=bug_report.md)**
@@ -113,9 +112,9 @@ Du möchtest eigene Gebiete **zeichnen, bearbeiten und farblich markieren**?
 - Без отслеживания — файлы карт и геопозиция остаются **только на твоём устройстве**.
 - Подробнее: **[Политика конфиденциальности (PRIVACY.md)](PRIVACY.md#русский)**.
 
-### <img src="assets/pro-logo.png" alt="Sibkai Map Pro logo" width="28" align="absmiddle" /> Скоро: Sibkai Map Pro
-Нужно **рисовать, редактировать и раскрашивать** свои полигоны территорий?
-**Sibkai Map Pro** готовится к выходу. Если есть идеи или пожелания — пиши в **[Issues](https://github.com/ROMIO75/sibkai-map-field/issues/new/choose)**!
+### <img src="assets/pro-logo.png" alt="Sibkai Map Pro logo" width="28" align="absmiddle" /> Редактор территорий: Sibkai Map Pro
+Нужно **рисовать, редактировать, раскрашивать и экспортировать** свои полигоны территорий?
+Смотри **[Sibkai Map Pro](https://github.com/ROMIO75/sibkai-map-pro)** — в **[Microsoft Store](https://apps.microsoft.com/detail/9PN9N1W3TN63)**!
 
 ### Обратная связь и поддержка
 - Нашёл ошибку? **[Сообщить о баге](https://github.com/ROMIO75/sibkai-map-field/issues/new?template=bug_report.md)**
