@@ -1,12 +1,12 @@
 ---
 name: Feature Request
-about: Suggest an idea for Sibkai Map Field or Sibkai Map Pro
+about: Suggest an idea for Sibkai Map or Sibkai Map Pro
 title: "[Idea]: "
 labels: enhancement
 ---
 
 **Which app is this for?**
-- [ ] Sibkai Map Field (Free)
+- [ ] Sibkai Map (Free)
 - [ ] Sibkai Map Pro
 
 **Describe the feature you'd like**

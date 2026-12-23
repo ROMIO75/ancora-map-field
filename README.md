@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="assets/banner.jpg" alt="Sibkai Map Field banner" width="100%" />
+  <img src="assets/banner.jpg" alt="Sibkai Map banner" width="100%" />
 </p>
 
 <h1 align="center">
-  <img src="assets/logo.png" alt="Sibkai Map Field logo" width="38" align="absmiddle" />&nbsp;Sibkai Map Field
+  <img src="assets/logo.png" alt="Sibkai Map logo" width="38" align="absmiddle" />&nbsp;Sibkai Map
 </h1>
 
 <p align="center">
@@ -27,28 +27,26 @@
 ## English
 
 ### Download
-Get **Sibkai Map Field** for free on the Microsoft Store:
+Get **Sibkai Map** for free on the Microsoft Store:
 **[apps.microsoft.com/detail/9p6dm2vgkcdf](https://apps.microsoft.com/detail/9p6dm2vgkcdf)**
 
 ### Key Features
 - **One-Click Territory Files:** Opens **KML** and **GeoJSON** territory maps directly (including UTF-8 and UTF-16 exports from desktop GIS and scheduling tools).
 - **Street & Building Insights:** Select any territory polygon to view its internal streets and estimated residential building counts powered by OpenStreetMap data.
 - **Live GPS Tracking:** Built-in *"Where am I?"* positioning to see your real-time location relative to territory boundaries.
-- **One-Click Navigation:** Open routes to selected territories directly in your default map navigator.
+- **One-Click Navigation:** Open routes to selected territories directly in Google Maps.
 - **Smart Search:** Quickly find territories by number, group name, street, or city.
 - **Themes & Localization:** Light, Dark, and Windows system themes, plus **15 interface languages**.
 - **Optional HD Satellite View:** Connect your own MapTiler API key (Bring Your Own Key) whenever you need high-resolution satellite imagery.
 
 ### Privacy-First
-- No ads
-- No subscriptions
-- No user accounts required
-- No tracking — your map files and location stay **100% on your device** and are never uploaded to external servers.
-- Read the full **[Privacy Policy (PRIVACY.md)](PRIVACY.md)**.
+- No ads, no subscriptions, no user accounts required.
+- Your KML/GeoJSON map files stay on your device.
+- See **[Privacy Policy (PRIVACY.md)](PRIVACY.md)** and the official privacy page: **[ancora-apps-legal.netlify.app](https://ancora-apps-legal.netlify.app/)**.
 
 ### <img src="assets/pro-logo.png" alt="Sibkai Map Pro logo" width="28" align="absmiddle" /> Companion Editor: Sibkai Map Pro
 <p align="center">
-  <img src="assets/field-vs-pro.jpg" alt="Sibkai Map Field vs Sibkai Map Pro" width="85%" />
+  <img src="assets/field-vs-pro.jpg" alt="Sibkai Map vs Sibkai Map Pro" width="85%" />
 </p>
 
 Need to **draw, edit, color-code, and export** your own custom territory polygons?
@@ -65,22 +63,22 @@ Check out **[Sibkai Map Pro](https://github.com/ROMIO75/sibkai-map-pro)** — th
 ## Deutsch
 
 ### Download
-Hol dir **Sibkai Map Field** kostenlos im Microsoft Store:
+Hol dir **Sibkai Map** kostenlos im Microsoft Store:
 **[apps.microsoft.com/detail/9p6dm2vgkcdf](https://apps.microsoft.com/detail/9p6dm2vgkcdf)**
 
 ### Hauptfunktionen
 - **KML & GeoJSON sofort öffnen:** Kompatibel mit UTF-8- und UTF-16-Dateien aus Desktop-GIS- und Planungstools.
 - **Straßen- & Gebäudeübersicht:** Wähle ein Gebietspolygon aus und sieh dir interne Straßen und die geschätzte Anzahl der Wohngebäude (via OpenStreetMap) an.
 - **Live-GPS-Ortung:** Prüfe mit *„Wo bin ich?“* in Echtzeit deine Position im Verhältnis zu Gebietsgrenzen.
-- **Navigation mit einem Klick:** Starte die Route zum ausgewählten Gebiet direkt in deiner Standard-Kartenapp.
+- **Navigation mit einem Klick:** Starte die Route zum ausgewählten Gebiet direkt in Google Maps.
 - **Intelligente Suche:** Suche schnell nach Gebietsnummer, Gruppenname, Straße oder Stadt.
 - **Themes & Sprachen:** Helles, dunkles und System-Design sowie **15 Oberflächensprachen**.
 - **Optionales HD-Satellitenbild:** Nutze deinen eigenen MapTiler-API-Schlüssel (BYOK), wenn du hochauflösende Satellitenkarten brauchst.
 
 ### Datenschutz
 - Keine Werbung, keine Abos, kein Benutzerkonto nötig.
-- Kein Tracking — deine Kartendateien und dein Standort bleiben **lokal auf deinem Gerät**.
-- Vollständige **[Datenschutzerklärung (PRIVACY.md)](PRIVACY.md#deutsch)**.
+- Deine KML-/GeoJSON-Kartendateien bleiben auf deinem Gerät.
+- Siehe **[Datenschutzerklärung (PRIVACY.md)](PRIVACY.md#deutsch)** und die offizielle Seite: **[ancora-apps-legal.netlify.app](https://ancora-apps-legal.netlify.app/)**.
 
 ### <img src="assets/pro-logo.png" alt="Sibkai Map Pro logo" width="28" align="absmiddle" /> Begleit-Editor: Sibkai Map Pro
 Du möchtest eigene Gebiete **zeichnen, bearbeiten, farblich markieren und exportieren**?
@@ -95,22 +93,22 @@ Sieh dir **[Sibkai Map Pro](https://github.com/ROMIO75/sibkai-map-pro)** an — 
 ## Русский
 
 ### Скачать
-Установи **Sibkai Map Field** бесплатно из Microsoft Store:
+Установи **Sibkai Map** бесплатно из Microsoft Store:
 **[apps.microsoft.com/detail/9p6dm2vgkcdf](https://apps.microsoft.com/detail/9p6dm2vgkcdf)**
 
 ### Возможности
 - **Файлы территорий в один клик:** мгновенно открывает карты **KML** и **GeoJSON** (включая UTF-8 и UTF-16 из GIS-программ и планировщиков).
 - **Улицы и дома внутри участка:** выбери полигон территории и смотри список внутренних улиц и оценку числа жилых зданий по данным OpenStreetMap.
 - **Живое GPS-позиционирование:** функция *«Где я?»* показывает твоё текущее положение относительно границ участка.
-- **Навигация в один клик:** быстрый переход к маршруту в стандартном навигаторе.
+- **Навигация в один клик:** быстрый переход к маршруту в Google Maps.
 - **Умный поиск:** по номеру территории, группе, улице или городу.
 - **Темы и языки:** светлая, тёмная и системная темы Windows + **15 языков интерфейса**.
 - **Опциональный HD-спутник:** можно подключить свой личный ключ MapTiler API (BYOK) для спутниковых снимков.
 
 ### Приватность
 - Без рекламы, без подписок и без аккаунтов.
-- Без отслеживания — файлы карт и геопозиция остаются **только на твоём устройстве**.
-- Подробнее: **[Политика конфиденциальности (PRIVACY.md)](PRIVACY.md#русский)**.
+- Твои файлы карт KML/GeoJSON остаются на устройстве.
+- Подробнее: **[Политика конфиденциальности (PRIVACY.md)](PRIVACY.md#русский)** и официальная страница: **[ancora-apps-legal.netlify.app](https://ancora-apps-legal.netlify.app/)**.
 
 ### <img src="assets/pro-logo.png" alt="Sibkai Map Pro logo" width="28" align="absmiddle" /> Редактор территорий: Sibkai Map Pro
 Нужно **рисовать, редактировать, раскрашивать и экспортировать** свои полигоны территорий?
